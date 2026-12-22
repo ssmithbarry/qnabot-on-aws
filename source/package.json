@@ -125,7 +125,7 @@
         "recursive-readdir": "^2.2.2",
         "require-dir": "^0.3.2",
         "roboto-fontface": "^0.8.0",
-        "sanitize-html": "^2.13.0",
+        "sanitize-html": "^2.18.2",
         "sass": "^1.69.3",
         "simple-encryptor": "^3.0.0",
         "slackify-markdown": "^4.1.0",
