@@ -26,7 +26,7 @@
         "handlebars": "^4.7.8",
         "langchain": "^0.3.5",
         "linkifyjs": "^4.3.2",
-        "sanitize-html": "^2.13.0",
+        "sanitize-html": "^2.19.0",
         "simple-encryptor": "^3.0.0",
         "static-eval": "^2.1.0"
     },
